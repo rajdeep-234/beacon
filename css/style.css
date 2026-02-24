@@ -1,0 +1,193 @@
+body {
+  font-family: "Poppins", sans-serif;
+}
+.container {
+  max-width: 1500px;
+  margin: auto;
+  padding-inline: 16px;
+}
+
+/* Hero Background */
+.hero-section {
+  min-height: 100vh;
+
+  background: linear-gradient(to bottom, #ffffff, #f6ebe5, #f0e2da);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Glass Card */
+.hero-card {
+  background: rgba(255, 255, 255, 0.7);
+
+  border-radius: 20px;
+
+  backdrop-filter: blur(10px);
+
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+
+  animation: fadeUp 1s ease;
+}
+
+/* Logo */
+.logo-circle {
+  width: 80px;
+  height: 80px;
+
+  border-radius: 50%;
+
+  background: white;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+
+  animation: float 3s infinite ease-in-out;
+}
+
+/* Title */
+.hero-title {
+  font-size: 42px;
+  font-weight: 600;
+
+  color: #2d3748;
+}
+
+/* Text */
+.hero-text {
+  max-width: 600px;
+
+  color: #6b7280;
+}
+
+/* Button */
+.contact-btn {
+  background: linear-gradient(45deg, #c084fc, #ec4899);
+
+  color: white;
+
+  padding: 12px 30px;
+
+  border-radius: 30px;
+
+  border: none;
+
+  font-weight: 500;
+
+  transition: 0.4s;
+}
+
+.contact-btn:hover {
+  transform: translateY(-4px);
+
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Image */
+.hero-image img {
+  border-radius: 15px;
+
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
+
+  transition: 0.5s;
+}
+
+.hero-image img:hover {
+  transform: scale(1.03);
+}
+
+/* Animations */
+
+.animate-fade-up {
+  animation: fadeUp 1s ease forwards;
+}
+
+.animate-fade-down {
+  animation: fadeDown 1s ease forwards;
+}
+
+.animate-zoom-in {
+  animation: zoomIn 1.2s ease forwards;
+}
+
+.delay-1 {
+  animation-delay: 0.3s;
+}
+
+.delay-2 {
+  animation-delay: 0.6s;
+}
+
+/* Keyframes */
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeDown {
+  from {
+    opacity: 0;
+    transform: translateY(-40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes zoomIn {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+}
+h1 {
+  font-size: clamp(1.5rem, 5vw, 4.063rem);
+  line-height: 1.2;
+  color: #18212d;
+  font-weight: 400;
+}
+p {
+  color: #717175;
+}
+.capitalize{
+    text-transform: capitalize;
+}
+img{
+    max-width: 100%;
+    height: auto;
+    display: block;
+    vertical-align: middle;
+}
+/* .p-8{
+    padding: calc(0.25*8);
+} */
